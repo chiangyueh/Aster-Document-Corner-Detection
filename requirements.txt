@@ -4,3 +4,5 @@ opencv-python-headless==5.0.0.93
 pillow==12.3.0
 pyyaml==6.0.3
 h5py==3.16.0
+onnx==1.23.2
+MNN==3.6.2
