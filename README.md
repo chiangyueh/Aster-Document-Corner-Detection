@@ -28,3 +28,24 @@ python -m aster train --set train.device=cpu
 python -m aster evaluate --model weights/Aster.pt --data data/real_test --vis export/preview
 ```
 
+## 匯出
+
+```bash
+python -m aster export --model weights/Aster.pt --out export/Aster.onnx --mnn export/Aster.mnn
+```
+
+
+<h2>四角標記示範</h2>
+
+<p align="center">
+  <img src="examples/document_original.png" width="320">
+  <img src="examples/document_marked.png" width="320">
+</p>
+
+<h2>Aster 模型應用於 Camonster 文件攤平效果 <a href="https://www.camonster.online/scan/">https://www.camonster.online/scan/</a></h2>
+
+<p align="center">
+  <img src="examples/doocument-after-small.webp" width="320">
+</p>
+
+
